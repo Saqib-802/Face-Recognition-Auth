@@ -35,6 +35,7 @@ function App() {
     if (!faceio) return;
     
     setLoading(true);
+    //test
     setStatus("Starting enrollment...");
 
     try {
